@@ -4,24 +4,6 @@
 - [ ] incomplete
 - [x] completed
 <style>
-body, form, ul, li, p, h1, h2, h3, h4, h5
-{
-	margin: 0;
-	padding: 0;
-}
-body { background-color: #606061; color: #ffffff; margin: 60px 0 0; }
-img { border: none; }
-p
-{
-	font-size: 1em;
-	margin: 0 0 1em 0;
-}
-
-html { font-size: 100%; /* IE hack */ }
-body { font-size: 1em; /* Sets base font size to 16px */ }
-table { font-size: 100%; /* IE hack */ }
-input, select, textarea, th, td { font-size: 1em; }
-
 /* Branding */
 #cssninja
 {
