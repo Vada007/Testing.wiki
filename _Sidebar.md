@@ -27,6 +27,35 @@ li input + ol {
     display: block;
     height: 1em;
 }
+li input + ol > li {
+    display: none;
+    margin-left: -14px !important;
+    padding-left: 1px;
+}
+li label {
+    background: url(folder.png) 15px 1px no-repeat;
+}
+li.file a {
+    background: url(document.png) 0 -1px no-repeat;
+    color: #fff;
+    padding-left: 21px;
+    text-decoration: none;
+    display: block;
+}
+li {
+    position: relative;
+    margin-left: -15px;
+    list-style: none;
+}
+li.file {
+    margin-left: -1px !important;
+}
+li.file a[href $= '.pdf']     { background-position: -16px -1px; }
+li.file a[href $= '.html']    { background-position: -32px -1px; }
+li.file a[href $= '.css']     { background-position: -48px -1px; }
+li.file a[href $= '.js']      { background-position: -64px -1px; }
+li.file a[href *= '.pdf']   { background-position: -16px -1px; }
+li.file a[href *= '.html']  { background-position: -32px -1px; }
 </style>
 <ol>
     <li class="file"><a href="document.pdf">File 1</a></li>
