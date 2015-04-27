@@ -3,3 +3,9 @@
 - [ ] normal **formatting**, @mentions, #1234 refs
 - [ ] incomplete
 - [x] completed
+
+<table>
+    <tr>
+        <td>Foo</td>
+    </tr>
+</table>
