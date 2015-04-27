@@ -1,1 +1,14 @@
-Use the `printf()` function
+`{`
+	`"Header": {`
+		`"From": "",`
+		`"To": "",`
+		`"DateTime": "",`
+		`"PartnerID": "",`
+		`"HubID": "",`
+		`"Type": "",`
+		`"DeviceType": "",`
+		`"DeviceOS": "",`
+		`"FromIP": "",`
+		`"Region": "enUS"`
+	`}`
+`}`
