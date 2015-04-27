@@ -4,61 +4,39 @@
 - [ ] incomplete
 - [x] completed
 <style>
-.clt, .clt ul, .clt li {
-     position: relative;
-}
-
-.clt ul {
-    list-style: none;
-    padding-left: 32px;
-}
-.clt li::before, .clt li::after {
-    content: "";
+li input {
     position: absolute;
-    left: -12px;
+    left: 0;
+    margin-left: 0;
+    opacity: 0;
+    z-index: 2;
+    cursor: pointer;
+    height: 1em;
+    width: 1em;
+    top: 0;
 }
-.clt li::before {
-    border-top: 1px solid #000;
-    top: 9px;
-    width: 8px;
-    height: 0;
+li label {
+    background: url(folder-horizontal.png) 15px 1px no-repeat;
+    cursor: pointer;
+    display: block;
+    padding-left: 37px;
 }
-.clt li::after {
-    border-left: 1px solid #000;
-    height: 100%;
-    width: 0px;
-    top: 2px;
-}
-.clt ul > li:last-child::after {
-    height: 8px;
+li input + ol {
+    background: url(toggle-small-expand.png) 40px 0 no-repeat;
+    margin: -0.938em 0 0 -44px; /* 15px */
+    display: block;
+    height: 1em;
 }
 </style>
-<div class="clt">
-  <ul>
+<ol>
+    <li class="file"><a href="document.pdf">File 1</a></li>
     <li>
-      Fruit
-      <ul>
-        <li>
-          Red
-          <ul>
-            <li>Cherry</li>
-            <li>Strawberry</li>
-          </ul>
-        </li>
-        <li>
-          Yellow
-          <ul>
-            <li>Banana</li>
-          </ul>
-        </li>
-      </ul>
+        <label for="subfolder1">Subfolder 1</label>
+        <input type="checkbox" id="subfolder1" />
+        <ol>
+            <li class="file"><a href="">File 2</a></li>
+            <li class="file"><a href="">File 2</a></li>
+            <li class="file"><a href="">File 2</a></li>
+        </ol>
     </li>
-    <li>
-      Meat
-      <ul>
-        <li>Beef</li>
-        <li>Pork</li>
-      </ul>
-    </li>
-  </ul>
- </div>
+</ol>
