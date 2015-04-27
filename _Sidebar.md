@@ -1,1 +1,1 @@
-test
+[id]: <http://example.com/>
