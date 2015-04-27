@@ -1,3 +1,1 @@
-   *   Red
-*   Green
-*   Blue
+Use the `printf()` function
