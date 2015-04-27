@@ -1,1 +1,3 @@
- 
+ *   Red
+*   Green
+*   Blue
