@@ -1,1 +1,1 @@
-[id]: http://example.com/  "Optional Title Here"
+\*literal asterisks\*
